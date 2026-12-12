@@ -1,0 +1,7 @@
+rules:
+  - name: clipping
+    question: "意図しない文字切れで内容を読めない箇所がありますか？"
+  - name: overlap
+    question: "要素どうしの重なりで文字や操作ボタンが隠れていますか？"
+  - name: untranslated
+    question: "日本語の画面に、固有名詞や入力値を除いて未翻訳の英語の操作ラベルがありますか？"

@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+/bin/
+/build/
+/dist/
+.build/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+/decide

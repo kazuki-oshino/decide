@@ -1,0 +1,5 @@
+rules:
+  - name: typo
+    question: "誤字や脱字がありますか？"
+  - name: next-step
+    question: "相手に何をしてほしいかが明記されていますか？"

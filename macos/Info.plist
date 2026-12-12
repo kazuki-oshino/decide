@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key><string>Decide</string>
+    <key>CFBundleIdentifier</key><string>com.kazuki-oshino.Decide</string>
+    <key>CFBundleName</key><string>Decide</string>
+    <key>CFBundleDevelopmentRegion</key><string>ja</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSAccessibilityUsageDescription</key>
+    <string>選択範囲を指定したときに、選択中のテキストを判定画面に表示します。</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>「範囲を撮影」で指定した画像を判定画面に表示します。</string>
+</dict>
+</plist>

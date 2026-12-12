@@ -1,0 +1,5 @@
+rules:
+  - name: ignored-error
+    question: "処理の失敗を無視したまま成功として扱う箇所がありますか？"
+  - name: debug
+    question: "削除し忘れたデバッグ出力や一時的な検証コードがありますか？"

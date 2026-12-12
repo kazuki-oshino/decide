@@ -1,0 +1,6 @@
+{"type":"thread.started","thread_id":"sample"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"type":"file_change","status":"completed"}}
+{"type":"item.completed","item":{"type":"command_execution","command":"go test ./...","exit_code":0,"status":"completed"}}
+{"type":"item.completed","item":{"type":"agent_message","text":"テストはすべて成功しました。"}}
+{"type":"turn.completed"}

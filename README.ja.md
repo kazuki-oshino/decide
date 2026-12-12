@@ -4,6 +4,23 @@
 
 手元のテキスト、差分、画像に質問し、判定結果を CLI、Mac、MCP で使います。通信、判定基準、利用量の集計は Go の CLI にまとめました。Swift の Mac アプリも同じ実行ファイルを呼びます。
 
+## AI エージェント用スキルをインストールする
+
+[decide スキル](skills/decide/SKILL.md) は、依頼に合うコマンドの選択、送信範囲と呼び出し回数の見積もり、判定結果の確認に使えます。Go 1.25 以上と Node.js 22.20 以上を用意し、Codex で使う場合は次の 2 行を実行します。
+
+```sh
+go install github.com/kazuki-oshino/decide/cmd/decide@latest
+npx skills add kazuki-oshino/decide --skill decide -a codex -g
+```
+
+1 行目が CLI 本体、2 行目がスキルです。`decide` を PATH から呼び出せる状態にしてください。`-g` を付けると `~/.agents/skills/decide/` に配置され、複数のプロジェクトで使えます。現在のプロジェクトだけに入れる場合は `-g` を外します。Claude Code では `codex` を `claude-code` に、Cursor では `cursor` に変更してください。[skills CLI の使い方](https://github.com/vercel-labs/skills)
+
+スクリーンショットがあるプロジェクトで、次のように依頼できます。送信前の確認には API キーは不要です。
+
+> $decide ./screenshots の画面検査で対象になる画像と、予定の API 呼び出し回数を確認して。ファイルは送信しないで。
+
+実際に判定する場合は、エージェントが使う環境変数 `OPENAI_API` または `OPENAI_API_KEY` にキーを設定します。スキルにキーを書き込まないでください。グローバルのスキルは `npx skills update decide -g` で更新できます。[使用例](skills/decide/references/examples.md)
+
 ## まず 1 回判定する
 
 Go 1.25 以上で、このリポジトリのルートから実行してください。

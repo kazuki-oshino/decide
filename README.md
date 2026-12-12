@@ -12,6 +12,23 @@ decide image screenshot.png 'Is the submit button visible?'
 
 Decide uses the [OpenAI Decisions API](https://developers.openai.com/api/docs/guides/decisions) with your own API key. You can also run it as a local MCP server or build the macOS menu bar app. The app, CLI help, built-in prompts and some diagnostics are in Japanese. You can write questions and rules in English.
 
+## Install for AI agents
+
+Use the [decide skill](skills/decide/SKILL.md) to help an agent choose a command, estimate API calls, and verify findings. The skill and CLI install separately. With Go 1.25+ and Node.js 22.20+ available, run these commands for Codex.
+
+```sh
+go install github.com/kazuki-oshino/decide/cmd/decide@latest
+npx skills add kazuki-oshino/decide --skill decide -a codex -g
+```
+
+Make sure `decide` is on `PATH`. The second command installs the skill in `~/.agents/skills/decide/` across projects. Omit `-g` for the current project only. For Claude Code or Cursor, replace `codex` with `claude-code` or `cursor`. See the [skills CLI](https://github.com/vercel-labs/skills) for other agents.
+
+Try this prompt in Codex from a project with screenshots. The preview needs no API key.
+
+> $decide List the screenshots in ./screenshots that QA would check and estimate the number of calls. Do not send any files.
+
+For live checks, set `OPENAI_API_KEY` or `OPENAI_API` in the agent's environment. Keep credentials out of the skill. Update the global skill with `npx skills update decide -g`. See the [worked examples](skills/decide/references/examples.md) for more workflows.
+
 ## Install
 
 Use Go 1.25 or newer.

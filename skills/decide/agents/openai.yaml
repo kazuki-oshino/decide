@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decide"
+  short_description: "Triage text, code, and screenshots with the decide CLI"
+  default_prompt: "Use $decide to preview the scope and call count for a screenshot review before sending anything."
